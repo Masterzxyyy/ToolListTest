@@ -1,0 +1,16 @@
+# 自动忽略 VS 不需要上传的文件
+[Bb]in/
+[Oo]bj/
+*.user
+*.useross
+*.sln.docstates
+*.suo
+*.ide
+packages/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.dbmdl
+*.jfm
+.vs/
